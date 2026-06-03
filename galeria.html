@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería y Pedidos - Honey and Cream</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #fcf8f2; padding: 20px; color: #4a3b32; }
+        .container { max-width: 1100px; margin: 0 auto; }
+        h1 { color: #704214; text-align: center; }
+        
+        /* Distribución en dos columnas para el apartado único */
+        .seccion-integrada {
+            display: flex;
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .columna-galeria {
+            flex: 1.4;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        .columna-pedidos {
+            flex: 1;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 20px;
+            height: fit-content;
+        }
+        
+        /* Estilos de la Galería con 15 cuadros (Sin etiquetas de imagen) */
+        .gallery-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); 
+            gap: 12px; 
+            margin-top: 15px; 
+        }
+        .gallery-item { 
+            background-color: #e9e0d2; 
+            height: 120px; 
+            border-radius: 8px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            color: #555; 
+            font-weight: bold; 
+            text-align: center;
+            padding: 8px;
+            font-size: 0.85em;
+            border: 1px solid #d4a373;
+            transition: transform 0.2s;
+        }
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+        
+        /* Estilos de Pedidos Originales */
+        .order-option { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #eee; }
+        .total-box { margin-top: 20px; padding: 15px; background: #fefae0; font-weight: bold; font-size: 1.2em; display: flex; justify-content: space-between; }
+        .btn-order { background: #606c38; color: white; padding: 12px; width: 100%; border: none; border-radius: 4px; font-size: 1.1em; cursor: pointer; margin-top: 15px; }
+        
+        @media (max-width: 900px) {
+            .seccion-integrada { flex-direction: column; }
+            .columna-pedidos { position: static; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Galería y Pedidos en Línea</h1>
+    <p style="text-align:center;">Explora nuestro catálogo visual de 15 secciones y realiza tu compra fluida para recoger en el Drive Thru.</p>
+    
+    <div class="seccion-integrada">
+        
+        <div class="columna-galeria">
+            <h2>Galería Visual</h2>
+            <p>Muestra de la presentación de nuestros productos estrella, ingredientes y el establecimiento:</p>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="IMAGEBNES/WhatsApp Image 2026-05-28 at 9.43.27 PM.jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/WhatsApp Image 2026-05-28 at 9.43.28 PM.jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/WhatsApp Image 2026-05-28 at 9.43.27 PM (2).jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/WhatsApp Image 2026-05-28 at 9.43.27 PM (1).jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/logo.jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/latte.jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/americano.jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/frape.jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/moka frio.jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><a href="IMAGEBNES/WhatsApp Image 2026-05-25 at 1.51.50 PM.jpeg" target="_self"><img src="IMAGEBNES/WhatsApp Image 2026-05-28 at 8.23.06 PM.jpeg" width="154" height="130" alt=""></a></div>
+                <div class="gallery-item"><img src="IMAGEBNES/WhatsApp Image 2026-05-28 at 8.23.05 PM.jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/WhatsApp Image 2026-05-28 at 3.37.09 PM.jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/WhatsApp Image 2026-05-24 at 9.24.09 PM.jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/WhatsApp Image 2026-05-28 at 10.39.05 AM.jpeg" width="150" height="130" alt=""/></div>
+                <div class="gallery-item"><img src="IMAGEBNES/WhatsApp Image 2026-05-25 at 1.51.50 PM.jpeg" width="150" height="130" alt=""/></div>
+				<div class="gallery-item">
+					<video width="150" height="130" controls>
+					<source src="VIDEO/WhatsApp Video 2026-05-29 at 12.57.09 AM (1).mp4">
+					</video>
+					<div class="gallery-item">
+					<video witch="150" height="120" controls>
+						<source src="VIDEO/WhatsApp Video 2026-05-29 at 12.57.10 PM (1).mp4"</video></div>
+						 <div class="gallery-item"><img src="IMAGEBNES/5fc8ffbea29353d30555f6e02afb94ac.gif" width="150" height="130" alt=""/></div>
+	
+            </div>
+        </div>
+        
+        <div class="columna-pedidos">
+            <h2>Haz tu Pedido</h2>
+            <form id="orderForm">
+                <div class="order-option">
+                    <span>Honey Latte ($65.00)</span>
+                    <input type="number" class="qty-input" data-price="65" min="0" value="0" style="width: 50px; padding: 5px;">
+                </div>
+
+                <div class="order-option">
+                    <span>Espresso Americano ($45.00)</span>
+                    <input type="number" class="qty-input" data-price="45" min="0" value="0" style="width: 50px; padding: 5px;">
+                </div>
+
+                <div class="order-option">
+                    <span>Cappuccino Vanilla Sin Azúcar ($58.00)</span>
+                    <input type="number" class="qty-input" data-price="58" min="0" value="0" style="width: 50px; padding: 5px;">
+                </div>
+
+                <div class="order-option">
+                    <span>Mocaccino Cream ($62.00)</span>
+                    <input type="number" class="qty-input" data-price="62" min="0" value="0" style="width: 50px; padding: 5px;">
+                </div>
+
+                <div class="total-box">
+                    <span>Total Estimado:</span>
+                    <span id="orderTotal">$0.00</span>
+                </div>
+                
+                <button type="button" class="btn-order" id="btnConfirmar">Confirmar Pedido para Recoger</button>
+            </form>
+        </div>
+        
+    </div>
+</div>
+
+<script>
+    // Lógica de programación original intacta
+    const inputs = document.querySelectorAll('.qty-input');
+    const totalDisplay = document.getElementById('orderTotal');
+    const btnConfirmar = document.getElementById('btnConfirmar');
+
+    function calcularTotal() {
+        let total = 0;
+        inputs.forEach(input => {
+            const precio = parseFloat(input.getAttribute('data-price'));
+            const cantidad = parseInt(input.value) || 0;
+            total += precio * cantidad;
+        });
+        totalDisplay.textContent = `$${total.toFixed(2)}`;
+    }
+
+    inputs.forEach(input => {
+        input.addEventListener('input', calcularTotal);
+    });
+
+    btnConfirmar.addEventListener('click', function() {
+        let totalActual = parseFloat(totalDisplay.textContent.replace('$', ''));
+        
+        if (totalActual > 0) {
+            alert(`¡Pedido confirmado con éxito! Tu total es de ${totalDisplay.textContent}. Conduce a la ventanilla de Drive Thru para recogerlo de inmediato.`);
+            document.getElementById('orderForm').reset();
+            calcularTotal();
+        } else {
+            alert('Por favor, selecciona al menos 1 producto antes de confirmar tu pedido.');
+        }
+    });
+</script>
+</body>
+</html>
